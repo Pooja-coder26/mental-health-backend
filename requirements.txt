@@ -1,0 +1,5 @@
+fastapi
+uvicorn[standard]
+pydantic
+# transformers   # optional, if you use HF models
+# torch          # if required by chosen transformer models
